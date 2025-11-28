@@ -17,6 +17,7 @@ namespace TelefonszamokDolgozat
                 telefonszamok.Add("+36202775895");
                 telefonszamok.Add("06203568987");
                 telefonszamok.Add("(06)20/25582222");
+                telefonszamok.Add("(0620/25582222");
                 telefonszamok.Add("203568978+");
                 telefonszamok.Add("nullahat202289578548");
                 Console.Clear();
@@ -150,7 +151,22 @@ namespace TelefonszamokDolgozat
                 }
                 else if (valaszt == "8")
                 {
-
+                    Console.Clear();
+                    foreach (var telefonszam in telefonszamok)
+                    {
+                        bool tartalmaz = false;
+                        foreach (var karakter in telefonszam)
+                        {
+                            if (karakter == '(' || karakter == ')')
+                            { 
+                                tartalmaz = true;
+                            }
+                        }
+                        if (tartalmaz)
+                        { 
+                            Console.WriteLine(telefonszam);
+                        }
+                    }
                 }
                 Console.ReadKey();
             }
