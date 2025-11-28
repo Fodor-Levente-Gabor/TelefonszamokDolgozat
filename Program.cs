@@ -93,11 +93,44 @@ namespace TelefonszamokDolgozat
                     }
                 }
                 else if (valaszt == "5")
-                { 
+                {
+                    Console.Clear();
+                    foreach (var telefonszam in telefonszamok)
+                    {
+                        bool tartalmaz = false;
+                        foreach (var karakter in telefonszam)
+                        {
+                            if (karakter == '6')
+                            {
+                                tartalmaz = true;
+                            }
+                        }
+                        if (tartalmaz)
+                        {
+                            Console.WriteLine(telefonszam);
+                        }
+                    }
                 }
                 else if (valaszt == "6")
                 {
-                
+                    Console.Clear();
+                    foreach (var telefonszam in telefonszamok)
+                    {
+                        bool jo = true;
+                        string ujTelfonszam = telefonszam.Substring(1);
+                        foreach (var karakter in ujTelfonszam)
+                        {
+                            if (!char.IsDigit(karakter))
+                            {
+                                jo = false;
+                            }
+                            
+                        }
+                        if (telefonszam[0] == '+' && jo)
+                        {
+                            Console.WriteLine(telefonszam);
+                        }
+                    }
                 }
                 else if (valaszt == "7")
                 { 
