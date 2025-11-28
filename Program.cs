@@ -74,8 +74,23 @@ namespace TelefonszamokDolgozat
                     }
                 }
                 else if (valaszt == "4")
-                { 
-                
+                {
+                    Console.Clear();
+                    foreach (var telefonszam in telefonszamok)
+                    {
+                        bool jo = true;
+                        foreach (char karakter in telefonszam)
+                        {
+                            if (!char.IsDigit(karakter) && karakter != '+')
+                            {
+                                jo = false;
+                            }
+                        }
+                        if (jo)
+                        {
+                            Console.WriteLine(telefonszam);
+                        }
+                    }
                 }
                 else if (valaszt == "5")
                 { 
