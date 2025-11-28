@@ -64,14 +64,22 @@ namespace TelefonszamokDolgozat
                 }
                 else if (valaszt == "3")
                 {
-                
+                    Console.Clear();
+                    foreach (var telefonszam in telefonszamok)
+                    {
+                        if (telefonszam.Length == 12)
+                        { 
+                            Console.WriteLine(telefonszam);
+                        }
+                    }
                 }
                 else if (valaszt == "4")
                 { 
                 
                 }
                 else if (valaszt == "5")
-                { }
+                { 
+                }
                 else if (valaszt == "6")
                 {
                 
