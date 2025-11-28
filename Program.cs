@@ -133,8 +133,20 @@ namespace TelefonszamokDolgozat
                     }
                 }
                 else if (valaszt == "7")
-                { 
-                
+                {
+                    Console.Clear();
+                    foreach (var telefonszam in telefonszamok)
+                    {
+                        string elsoKetto = "";
+                        for (int a = 0; a < 2; a++)
+                        {
+                            elsoKetto += telefonszam[a];
+                        }
+                        if (elsoKetto == "06")
+                        { 
+                            Console.WriteLine(telefonszam);
+                        }
+                    }
                 }
                 else if (valaszt == "8")
                 {
